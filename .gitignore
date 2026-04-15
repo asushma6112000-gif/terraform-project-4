@@ -1,0 +1,20 @@
+# --- Terraform Junk ---
+# Ignore all .terraform folders in any sub-directory
+**/.terraform/
+
+# Ignore all local state files (since you use S3, these shouldn't be here, but stay safe)
+**/*.tfstate*
+
+# Ignore the dependency lock file (optional, but keeps it clean)
+.terraform.lock.hcl
+
+# --- Security (CRITICAL) ---
+# Ignore ALL variable files (dev.tfvars, prod.tfvars, etc.)
+# This prevents your AWS AMI IDs and secrets from leaking
+**/*.tfvars
+**/*.tfvars.json
+
+# --- Logs & OS ---
+*.log
+crash.log
+.DS_Store

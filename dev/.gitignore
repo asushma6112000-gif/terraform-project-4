@@ -1,0 +1,16 @@
+# Ignore all .terraform folders in any sub-directory
+**/.terraform/
+
+# Ignore all local state files
+**/*.tfstate*
+
+# Ignore ALL variable files (dev.tfvars, prod.tfvars, etc.)
+**/*.tfvars
+**/*.tfvars.json
+
+# Ignore lock files and logs
+.terraform.lock.hcl
+*.log
+
+# OS specific files
+.DS_Store
